@@ -1,6 +1,13 @@
 rust-postgis
 ============
 
+> **This repository has moved to [EvanCarroll/rust-postgis](https://github.com/EvanCarroll/rust-postgis).**
+>
+> Development continues there, and new releases are published under the same
+> crates.io package name, [`postgis`](https://crates.io/crates/postgis). The move
+> was made [with the original author's blessing](https://github.com/andelf/rust-postgis/pull/38#issuecomment-7938146331).
+> Please open new issues and pull requests in the new repository.
+
 [![Build Status](https://travis-ci.org/andelf/rust-postgis.svg?branch=master)](https://travis-ci.org/andelf/rust-postgis)
 [![Crates.io](https://meritbadge.herokuapp.com/postgis)](https://crates.io/crates/postgis)
 
